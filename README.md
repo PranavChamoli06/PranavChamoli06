@@ -1,5 +1,7 @@
 <h1 align="center">Hi 👋, I'm Pranav Chamoli</h1>
 
+---
+
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=PranavChamoli06&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/PranavChamoli06?style=for-the-badge&logo=github" />

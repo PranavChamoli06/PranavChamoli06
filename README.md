@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Pranav Chamoli</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Spring+Boot+%7C+React+Developer;Always+Learning+New+Technologies" />
-</p>
-
-<p align="center">
 <img src="https://komarev.com/ghpvc/?username=PranavChamoli06&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/PranavChamoli06?style=for-the-badge&logo=github" />
 <img src="https://img.shields.io/github/stars/PranavChamoli06?affiliations=OWNER&style=for-the-badge&logo=github" />
